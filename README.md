@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/orbit-banner.gif" alt="Nikhil Chhetri — Ideas into impact. Full-stack and creative developer, with an animated wireframe globe." width="100%" />
+  <img src="./assets/workstation-banner.gif" alt="Nikhil Chhetri — Ideas into impact. Full-stack and creative developer, with an animated coding workstation." width="100%" />
 
   <h3>Hi, I'm Nikhil 👋</h3>
   <p>I'm focused on full-stack and frontend development, building useful web experiences with React, Next.js, TypeScript and Python. I'm especially interested in interactive products and applied AI.</p>
