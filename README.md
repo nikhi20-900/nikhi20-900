@@ -2,10 +2,11 @@
   <img src="./assets/animated-banner.gif" alt="Nikhil Chhetri — Ideas into impact. Building useful things, one project at a time." width="100%" />
 
   <h3>Hi, I'm Nikhil 👋</h3>
-  <p>I build thoughtful digital experiences and explore how AI, data, and software can solve real problems.</p>
+  <p>I'm focused on full-stack and frontend development, building useful web experiences with React, Next.js, TypeScript and Python. I'm especially interested in interactive products and applied AI.</p>
   <p><strong>Make the assumptions visible. Keep people in control. Build something useful.</strong></p>
 
   <a href="https://nikhil-portfolio-rose.vercel.app"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-75D8C3?style=for-the-badge&logo=vercel&logoColor=0A0F18" alt="Visit my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nikhil-chhetri-115747284/"><img src="https://img.shields.io/badge/LINKEDIN-172832?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/nikhi20-900?tab=repositories"><img src="https://img.shields.io/badge/VIEW_MY_PROJECTS-172832?style=for-the-badge&logo=github&logoColor=white" alt="View my repositories" /></a>
 </div>
 
